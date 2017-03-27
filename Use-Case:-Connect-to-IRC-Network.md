@@ -1,3 +1,1 @@
-Hello
-
-[[/connection.png|Connection]]
+![Connection](https://github.com/dbanerjee1979/dirc-swing/wiki/connection.png)
