@@ -1,3 +1,3 @@
 Hello
 
-[[/connection.png]]
+[[/connection.png|Connection]]
